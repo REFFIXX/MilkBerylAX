@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **MilkBerylAX is now [LinkWRT](https://github.com/REFFIXX/LinkWRT).** The same firmware with a more professional name and look, and one home for all five routers. New versions come only there.
+>
+> **Your settings come along.** Get the `sysupgrade.bin` for your Beryl AX from [LinkWRT 4.0.0](https://github.com/REFFIXX/LinkWRT/releases/tag/v4.0.0-gl-mt3000), open **System → Upgrade**, choose the file, and leave Keep settings on. Everything here stays online.
+
 <p align="center">
   <img src="media/banner.svg" width="100%" alt="MilkBerylAX. The Beryl AX, unlocked. For the GL-MT3000: Wi-Fi 6 in your pocket. Now in beta.">
 </p>
